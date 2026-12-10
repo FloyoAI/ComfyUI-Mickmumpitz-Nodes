@@ -1425,22 +1425,18 @@ class Ideogram4_LoRA_Tagger:
 # built against the standalone DatasetCreation pack keep loading unchanged.
 NODE_CLASS_MAPPINGS = {
     "CCC_ShowImageTextPairs": ShowImageTextPairs,
-    "CCC_ImageBatchLoader": ImageBatchLoader,
     "CCC_PromptStudio": PromptStudio,
     "CCC_BBoxConverter": BBoxConverter,
     "CCC_BBoxAbsoluteConverter": BBoxAbsoluteConverter,
-    "CCC_TextBatchLoader": TextBatchLoader,
     "CCC_DatasetReviewer": DatasetReviewer,
     "CCC_Ideogram4_LoRA_Tagger": Ideogram4_LoRA_Tagger,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
     "CCC_ShowImageTextPairs": "Show Image + Text Pairs",
-    "CCC_ImageBatchLoader": "Image Batch Loader",
     "CCC_PromptStudio": "Prompt Studio (For Image Tagging)",
     "CCC_BBoxConverter": "Convert BBox [y,x,y,x] ↔ [x,y,x,y]",
     "CCC_BBoxAbsoluteConverter": "Convert BBox Relative → Absolute Pixel",
-    "CCC_TextBatchLoader": "Text Batch Loader",
     "CCC_DatasetReviewer": "Dataset Reviewer",
     "CCC_Ideogram4_LoRA_Tagger": "Ideogram 4 LoRA Tagger",
 }
